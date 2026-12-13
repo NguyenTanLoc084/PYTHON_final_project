@@ -1,0 +1,1021 @@
+{
+  "tao_luc": "2026-12-07T16:14:53+00:00",
+  "quy_tac": "Ghép khi cùng đội và tên trùng sau khi bỏ dấu, không phân biệt hoa thường.",
+  "so_cau_thu_statsbomb": 829,
+  "so_ten_openfootball": 122,
+  "so_ghep_duoc": 102,
+  "ten_openfootball_chua_ghep": [
+    {
+      "doi": "Argentina",
+      "ten_openfootball": "Mac Allister",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Brazil",
+      "ten_openfootball": "Vinícius Jr.",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Cameroon",
+      "ten_openfootball": "Jean-Eric Choupo-Moting",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Costa Rica",
+      "ten_openfootball": "Juan Vargas",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Costa Rica",
+      "ten_openfootball": "Keysher Fuller",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "England",
+      "ten_openfootball": "Foden",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "England",
+      "ten_openfootball": "Rashford",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "France",
+      "ten_openfootball": "Kolo Muani",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "France",
+      "ten_openfootball": "Mbappé",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Germany",
+      "ten_openfootball": "Kai Lukas Havertz",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Ghana",
+      "ten_openfootball": "Mohammed Salisu",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Morocco",
+      "ten_openfootball": "Hakim Zyiech",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Netherlands",
+      "ten_openfootball": "Wout Werghost",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Saudi Arabia",
+      "ten_openfootball": "Salem Al Dawasari",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Senegal",
+      "ten_openfootball": "Koulibaly",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "South Korea",
+      "ten_openfootball": "Cho Gue-sung",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Spain",
+      "ten_openfootball": "Dani Olmo",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Spain",
+      "ten_openfootball": "Marco Asensio",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "Switzerland",
+      "ten_openfootball": "Freuler",
+      "so_ung_vien": 0
+    },
+    {
+      "doi": "United States",
+      "ten_openfootball": "Pulisic",
+      "so_ung_vien": 0
+    }
+  ],
+  "cau_thu": [
+    {
+      "statsbomb_id": 38718,
+      "doi": "Argentina",
+      "ten_day_du": "Enzo Fernandez",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Enzo Fernández"
+      ]
+    },
+    {
+      "statsbomb_id": 29560,
+      "doi": "Argentina",
+      "ten_day_du": "Julián Álvarez",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Julián Álvarez"
+      ]
+    },
+    {
+      "statsbomb_id": 5503,
+      "doi": "Argentina",
+      "ten_day_du": "Lionel Andrés Messi Cuccittini",
+      "ten_goi": "Lionel Messi",
+      "ten_openfootball": [
+        "Lionel Messi"
+      ]
+    },
+    {
+      "statsbomb_id": 29201,
+      "doi": "Argentina",
+      "ten_day_du": "Nahuel Molina Lucero",
+      "ten_goi": "Nahuel Molina",
+      "ten_openfootball": [
+        "Nahuel Molina"
+      ]
+    },
+    {
+      "statsbomb_id": 2995,
+      "doi": "Argentina",
+      "ten_day_du": "Ángel Fabián Di María Hernández",
+      "ten_goi": "Ángel Di María",
+      "ten_openfootball": [
+        "Ángel Di María"
+      ]
+    },
+    {
+      "statsbomb_id": 8346,
+      "doi": "Australia",
+      "ten_day_du": "Craig Goodwin",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Craig Goodwin"
+      ]
+    },
+    {
+      "statsbomb_id": 5481,
+      "doi": "Australia",
+      "ten_day_du": "Mathew Leckie",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Mathew Leckie"
+      ]
+    },
+    {
+      "statsbomb_id": 33492,
+      "doi": "Australia",
+      "ten_day_du": "Mitchell Thomas Duke",
+      "ten_goi": "Mitchell Duke",
+      "ten_openfootball": [
+        "Mitchell Duke"
+      ]
+    },
+    {
+      "statsbomb_id": 3457,
+      "doi": "Belgium",
+      "ten_day_du": "Michy Batshuayi Tunga",
+      "ten_goi": "Michy Batshuayi",
+      "ten_openfootball": [
+        "Michy Batshuayi"
+      ]
+    },
+    {
+      "statsbomb_id": 5539,
+      "doi": "Brazil",
+      "ten_day_du": "Carlos Henrique Casimiro",
+      "ten_goi": "Casemiro",
+      "ten_openfootball": [
+        "Casemiro"
+      ]
+    },
+    {
+      "statsbomb_id": 22600,
+      "doi": "Brazil",
+      "ten_day_du": "Lucas Tolentino Coelho de Lima",
+      "ten_goi": "Lucas Paquetá",
+      "ten_openfootball": [
+        "Lucas Paquetá"
+      ]
+    },
+    {
+      "statsbomb_id": 4320,
+      "doi": "Brazil",
+      "ten_day_du": "Neymar da Silva Santos Junior",
+      "ten_goi": "Neymar",
+      "ten_openfootball": [
+        "Neymar"
+      ]
+    },
+    {
+      "statsbomb_id": 3280,
+      "doi": "Brazil",
+      "ten_day_du": "Richarlison de Andrade",
+      "ten_goi": "Richarlison",
+      "ten_openfootball": [
+        "Richarlison"
+      ]
+    },
+    {
+      "statsbomb_id": 7426,
+      "doi": "Cameroon",
+      "ten_day_du": "Jean-Charles Castelletto",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Jean-Charles Castelletto"
+      ]
+    },
+    {
+      "statsbomb_id": 11174,
+      "doi": "Cameroon",
+      "ten_day_du": "Vincent Paté Aboubakar",
+      "ten_goi": "Vincent Aboubakar",
+      "ten_openfootball": [
+        "Vincent Aboubakar"
+      ]
+    },
+    {
+      "statsbomb_id": 12365,
+      "doi": "Canada",
+      "ten_day_du": "Alphonso Davies",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Alphonso Davies"
+      ]
+    },
+    {
+      "statsbomb_id": 5839,
+      "doi": "Costa Rica",
+      "ten_day_du": "Yeltsin Ignacio Tejeda Valverde",
+      "ten_goi": "Yeltsin Tejeda",
+      "ten_openfootball": [
+        "Yeltsin Tejeda"
+      ]
+    },
+    {
+      "statsbomb_id": 5460,
+      "doi": "Croatia",
+      "ten_day_du": "Andrej Kramarić",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Andrej Kramarić"
+      ]
+    },
+    {
+      "statsbomb_id": 7693,
+      "doi": "Croatia",
+      "ten_day_du": "Bruno Petković",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Bruno Petković"
+      ]
+    },
+    {
+      "statsbomb_id": 5474,
+      "doi": "Croatia",
+      "ten_day_du": "Ivan Perišić",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Ivan Perišić"
+      ]
+    },
+    {
+      "statsbomb_id": 33018,
+      "doi": "Croatia",
+      "ten_day_du": "Joško Gvardiol",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Joško Gvardiol"
+      ]
+    },
+    {
+      "statsbomb_id": 28914,
+      "doi": "Croatia",
+      "ten_day_du": "Lovro Majer",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Lovro Majer"
+      ]
+    },
+    {
+      "statsbomb_id": 22041,
+      "doi": "Croatia",
+      "ten_day_du": "Marko Livaja",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Marko Livaja"
+      ]
+    },
+    {
+      "statsbomb_id": 16527,
+      "doi": "Croatia",
+      "ten_day_du": "Mislav Oršić",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Mislav Oršić"
+      ]
+    },
+    {
+      "statsbomb_id": 3959,
+      "doi": "Denmark",
+      "ten_day_du": "Andreas Christensen",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Andreas Christensen"
+      ]
+    },
+    {
+      "statsbomb_id": 28559,
+      "doi": "Ecuador",
+      "ten_day_du": "Enner Remberto Valencia Lastra",
+      "ten_goi": "Enner Valencia",
+      "ten_openfootball": [
+        "Enner Valencia"
+      ]
+    },
+    {
+      "statsbomb_id": 37726,
+      "doi": "Ecuador",
+      "ten_day_du": "Moisés Isaac Caicedo Corozo",
+      "ten_goi": "Moisés Caicedo",
+      "ten_openfootball": [
+        "Moisés Caicedo"
+      ]
+    },
+    {
+      "statsbomb_id": 22084,
+      "doi": "England",
+      "ten_day_du": "Bukayo Saka",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Bukayo Saka"
+      ]
+    },
+    {
+      "statsbomb_id": 10955,
+      "doi": "England",
+      "ten_day_du": "Harry Kane",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Harry Kane"
+      ]
+    },
+    {
+      "statsbomb_id": 9638,
+      "doi": "England",
+      "ten_day_du": "Jack Grealish",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Jack Grealish"
+      ]
+    },
+    {
+      "statsbomb_id": 3532,
+      "doi": "England",
+      "ten_day_du": "Jordan Brian Henderson",
+      "ten_goi": "Jordan Henderson",
+      "ten_openfootball": [
+        "Jordan Henderson"
+      ]
+    },
+    {
+      "statsbomb_id": 30714,
+      "doi": "England",
+      "ten_day_du": "Jude Bellingham",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Jude Bellingham"
+      ]
+    },
+    {
+      "statsbomb_id": 3318,
+      "doi": "England",
+      "ten_day_du": "Marcus Rashford",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Marcus Rashford"
+      ]
+    },
+    {
+      "statsbomb_id": 3233,
+      "doi": "England",
+      "ten_day_du": "Raheem Sterling",
+      "ten_goi": "Raheem Sterling",
+      "ten_openfootball": [
+        "Raheem Sterling"
+      ]
+    },
+    {
+      "statsbomb_id": 3026,
+      "doi": "France",
+      "ten_day_du": "Adrien Rabiot",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Adrien Rabiot"
+      ]
+    },
+    {
+      "statsbomb_id": 10481,
+      "doi": "France",
+      "ten_day_du": "Aurélien Djani Tchouaméni",
+      "ten_goi": "Aurélien Tchouaméni",
+      "ten_openfootball": [
+        "Aurelién Tchouaméni"
+      ]
+    },
+    {
+      "statsbomb_id": 3009,
+      "doi": "France",
+      "ten_day_du": "Kylian Mbappé Lottin",
+      "ten_goi": "Kylian Mbappé",
+      "ten_openfootball": [
+        "Kylian Mbappé"
+      ]
+    },
+    {
+      "statsbomb_id": 3604,
+      "doi": "France",
+      "ten_day_du": "Olivier Giroud",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Olivier Giroud"
+      ]
+    },
+    {
+      "statsbomb_id": 6704,
+      "doi": "France",
+      "ten_day_du": "Theo Bernard François Hernández",
+      "ten_goi": "Theo Hernández",
+      "ten_openfootball": [
+        "Théo Hernandez"
+      ]
+    },
+    {
+      "statsbomb_id": 8546,
+      "doi": "Germany",
+      "ten_day_du": "Niclas Füllkrug",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Niclas Füllkrug"
+      ]
+    },
+    {
+      "statsbomb_id": 8400,
+      "doi": "Germany",
+      "ten_day_du": "Serge Gnabry",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Serge Gnabry"
+      ]
+    },
+    {
+      "statsbomb_id": 10287,
+      "doi": "Germany",
+      "ten_day_du": "İlkay Gündoğan",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Ilkay Gündogan"
+      ]
+    },
+    {
+      "statsbomb_id": 3347,
+      "doi": "Ghana",
+      "ten_day_du": "André Ayew Pelé",
+      "ten_goi": "André Ayew",
+      "ten_openfootball": [
+        "André Ayew"
+      ]
+    },
+    {
+      "statsbomb_id": 17033,
+      "doi": "Ghana",
+      "ten_day_du": "Mohammed Kudus",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Mohammed Kudus"
+      ]
+    },
+    {
+      "statsbomb_id": 44225,
+      "doi": "Ghana",
+      "ten_day_du": "Osman Bukari",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Osman Bukari"
+      ]
+    },
+    {
+      "statsbomb_id": 5226,
+      "doi": "Iran",
+      "ten_day_du": "Mehdi Taremi",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Mehdi Taremi"
+      ]
+    },
+    {
+      "statsbomb_id": 5235,
+      "doi": "Iran",
+      "ten_day_du": "Ramin Rezaeian",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Ramin Rezaeian"
+      ]
+    },
+    {
+      "statsbomb_id": 5222,
+      "doi": "Iran",
+      "ten_day_du": "Roozbeh Cheshmi",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Roozbeh Cheshmi"
+      ]
+    },
+    {
+      "statsbomb_id": 37208,
+      "doi": "Japan",
+      "ten_day_du": "Ao Tanaka",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Ao Tanaka"
+      ]
+    },
+    {
+      "statsbomb_id": 30628,
+      "doi": "Japan",
+      "ten_day_du": "Daizen Maeda",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Daizen Maeda"
+      ]
+    },
+    {
+      "statsbomb_id": 8361,
+      "doi": "Japan",
+      "ten_day_du": "Ritsu Doan",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Ritsu Doan",
+        "Ritsu Dōan"
+      ]
+    },
+    {
+      "statsbomb_id": 8949,
+      "doi": "Japan",
+      "ten_day_du": "Takuma Asano",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Takuma Asano"
+      ]
+    },
+    {
+      "statsbomb_id": 26400,
+      "doi": "Mexico",
+      "ten_day_du": "Henry Josué Martín Mex",
+      "ten_goi": "Henry Martín",
+      "ten_openfootball": [
+        "Henry Martín"
+      ]
+    },
+    {
+      "statsbomb_id": 28825,
+      "doi": "Mexico",
+      "ten_day_du": "Luis Gerardo Chávez Magallón",
+      "ten_goi": "Luis Chávez",
+      "ten_openfootball": [
+        "Luis Chávez"
+      ]
+    },
+    {
+      "statsbomb_id": 139016,
+      "doi": "Morocco",
+      "ten_day_du": "Achraf Dari",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Achraf Dari"
+      ]
+    },
+    {
+      "statsbomb_id": 12149,
+      "doi": "Morocco",
+      "ten_day_du": "Nayef Aguerd",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Nayef Aguerd"
+      ]
+    },
+    {
+      "statsbomb_id": 5219,
+      "doi": "Morocco",
+      "ten_day_du": "Romain Saïss",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Romain Saïss"
+      ]
+    },
+    {
+      "statsbomb_id": 6301,
+      "doi": "Morocco",
+      "ten_day_du": "Youssef En-Nesyri",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Youssef En-Nesyri"
+      ]
+    },
+    {
+      "statsbomb_id": 21736,
+      "doi": "Morocco",
+      "ten_day_du": "Zakaria Aboukhlal",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Zakaria Aboukhlal"
+      ]
+    },
+    {
+      "statsbomb_id": 20750,
+      "doi": "Netherlands",
+      "ten_day_du": "Cody Mathès Gakpo",
+      "ten_goi": "Cody Gakpo",
+      "ten_openfootball": [
+        "Cody Gakpo"
+      ]
+    },
+    {
+      "statsbomb_id": 3311,
+      "doi": "Netherlands",
+      "ten_day_du": "Daley Blind",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Daley Blind"
+      ]
+    },
+    {
+      "statsbomb_id": 4318,
+      "doi": "Netherlands",
+      "ten_day_du": "Davy Klaassen",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Davy Klaassen"
+      ]
+    },
+    {
+      "statsbomb_id": 8125,
+      "doi": "Netherlands",
+      "ten_day_du": "Denzel Dumfries",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Denzel Dumfries"
+      ]
+    },
+    {
+      "statsbomb_id": 8118,
+      "doi": "Netherlands",
+      "ten_day_du": "Frenkie de Jong",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Frenkie de Jong"
+      ]
+    },
+    {
+      "statsbomb_id": 2988,
+      "doi": "Netherlands",
+      "ten_day_du": "Memphis Depay",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Memphis Depay"
+      ]
+    },
+    {
+      "statsbomb_id": 5660,
+      "doi": "Poland",
+      "ten_day_du": "Piotr Zieliński",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Piotr Zielinski"
+      ]
+    },
+    {
+      "statsbomb_id": 5668,
+      "doi": "Poland",
+      "ten_day_du": "Robert Lewandowski",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Robert Lewandowski"
+      ]
+    },
+    {
+      "statsbomb_id": 5204,
+      "doi": "Portugal",
+      "ten_day_du": "Bruno Miguel Borges Fernandes",
+      "ten_goi": "Bruno Fernandes",
+      "ten_openfootball": [
+        "Bruno Fernandes"
+      ]
+    },
+    {
+      "statsbomb_id": 5207,
+      "doi": "Portugal",
+      "ten_day_du": "Cristiano Ronaldo dos Santos Aveiro",
+      "ten_goi": "Cristiano Ronaldo",
+      "ten_openfootball": [
+        "Cristiano Ronaldo"
+      ]
+    },
+    {
+      "statsbomb_id": 38803,
+      "doi": "Portugal",
+      "ten_day_du": "Gonçalo Matias Ramos",
+      "ten_goi": "Gonçalo Ramos",
+      "ten_openfootball": [
+        "Gonçalo Ramos"
+      ]
+    },
+    {
+      "statsbomb_id": 12041,
+      "doi": "Portugal",
+      "ten_day_du": "João Félix Sequeira",
+      "ten_goi": "João Félix",
+      "ten_openfootball": [
+        "João Félix"
+      ]
+    },
+    {
+      "statsbomb_id": 20016,
+      "doi": "Portugal",
+      "ten_day_du": "Kléper Laveran Lima Ferreira",
+      "ten_goi": "Pepe",
+      "ten_openfootball": [
+        "Pepe"
+      ]
+    },
+    {
+      "statsbomb_id": 18360,
+      "doi": "Portugal",
+      "ten_day_du": "Rafael Alexandre Conceição Leão",
+      "ten_goi": "Rafael Leão",
+      "ten_openfootball": [
+        "Rafael Leão"
+      ]
+    },
+    {
+      "statsbomb_id": 5209,
+      "doi": "Portugal",
+      "ten_day_du": "Raphaël Adelino José Guerreiro",
+      "ten_goi": "Raphaël Guerreiro",
+      "ten_openfootball": [
+        "Raphaël Guerreiro"
+      ]
+    },
+    {
+      "statsbomb_id": 10868,
+      "doi": "Portugal",
+      "ten_day_du": "Ricardo Jorge Luz Horta",
+      "ten_goi": "Ricardo Horta",
+      "ten_openfootball": [
+        "Ricardo Horta"
+      ]
+    },
+    {
+      "statsbomb_id": 124901,
+      "doi": "Qatar",
+      "ten_day_du": "Mohammed Muntari",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Mohammed Muntari"
+      ]
+    },
+    {
+      "statsbomb_id": 51469,
+      "doi": "Saudi Arabia",
+      "ten_day_du": "Saleh Khalid Al Shehri",
+      "ten_goi": "Saleh Al Shehri",
+      "ten_openfootball": [
+        "Saleh Al Shehri"
+      ]
+    },
+    {
+      "statsbomb_id": 5187,
+      "doi": "Saudi Arabia",
+      "ten_day_du": "Salem Mohammed Al Dawsari",
+      "ten_goi": "Salem Al Dawsari",
+      "ten_openfootball": [
+        "Salem Al Dawsari"
+      ]
+    },
+    {
+      "statsbomb_id": 20611,
+      "doi": "Senegal",
+      "ten_day_du": "Boulaye Dia",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Boulaye Dia"
+      ]
+    },
+    {
+      "statsbomb_id": 88123,
+      "doi": "Senegal",
+      "ten_day_du": "Cheikh Ahmadou Bamba Mbacke Dieng",
+      "ten_goi": "Bamba Dieng",
+      "ten_openfootball": [
+        "Bamba Dieng"
+      ]
+    },
+    {
+      "statsbomb_id": 13314,
+      "doi": "Senegal",
+      "ten_day_du": "Famara Diedhiou",
+      "ten_goi": "Famara Diédhiou",
+      "ten_openfootball": [
+        "Famara Diédhiou"
+      ]
+    },
+    {
+      "statsbomb_id": 2941,
+      "doi": "Senegal",
+      "ten_day_du": "Ismaïla Sarr",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Ismaila Sarr"
+      ]
+    },
+    {
+      "statsbomb_id": 4269,
+      "doi": "Serbia",
+      "ten_day_du": "Aleksandar Mitrović",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Aleksandar Mitrović"
+      ]
+    },
+    {
+      "statsbomb_id": 18015,
+      "doi": "Serbia",
+      "ten_day_du": "Dušan Vlahović",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Dušan Vlahović"
+      ]
+    },
+    {
+      "statsbomb_id": 5589,
+      "doi": "Serbia",
+      "ten_day_du": "Sergej Milinković-Savić",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Sergej Milinković-Savić"
+      ]
+    },
+    {
+      "statsbomb_id": 27719,
+      "doi": "Serbia",
+      "ten_day_du": "Strahinja Pavlović",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Strahinja Pavlović"
+      ]
+    },
+    {
+      "statsbomb_id": 5620,
+      "doi": "South Korea",
+      "ten_day_du": "Hee-Chan Hwang",
+      "ten_goi": "Hwang Hee-Chan",
+      "ten_openfootball": [
+        "Hwang Hee-chan"
+      ]
+    },
+    {
+      "statsbomb_id": 23264,
+      "doi": "South Korea",
+      "ten_day_du": "Seung-Ho Paik",
+      "ten_goi": "Paik Seung-Ho",
+      "ten_openfootball": [
+        "Paik Seung-ho"
+      ]
+    },
+    {
+      "statsbomb_id": 5604,
+      "doi": "South Korea",
+      "ten_day_du": "Young-Gwon Kim",
+      "ten_goi": "Kim Young-Gwon",
+      "ten_openfootball": [
+        "Kim Young-gwon"
+      ]
+    },
+    {
+      "statsbomb_id": 6583,
+      "doi": "Spain",
+      "ten_day_du": "Carlos Soler Barragán",
+      "ten_goi": "Carlos Soler",
+      "ten_openfootball": [
+        "Carlos Soler"
+      ]
+    },
+    {
+      "statsbomb_id": 6748,
+      "doi": "Spain",
+      "ten_day_du": "Ferrán Torres García",
+      "ten_goi": "Ferrán Torres",
+      "ten_openfootball": [
+        "Ferran Torres"
+      ]
+    },
+    {
+      "statsbomb_id": 133353,
+      "doi": "Spain",
+      "ten_day_du": "Pablo Martín Páez Gavira",
+      "ten_goi": "Gavi",
+      "ten_openfootball": [
+        "Gavi"
+      ]
+    },
+    {
+      "statsbomb_id": 3477,
+      "doi": "Spain",
+      "ten_day_du": "Álvaro Borja Morata Martín",
+      "ten_goi": "Álvaro Morata",
+      "ten_openfootball": [
+        "Álvaro Morata"
+      ]
+    },
+    {
+      "statsbomb_id": 5545,
+      "doi": "Switzerland",
+      "ten_day_du": "Breel-Donald Embolo",
+      "ten_goi": "Breel Embolo",
+      "ten_openfootball": [
+        "Breel Embolo"
+      ]
+    },
+    {
+      "statsbomb_id": 5549,
+      "doi": "Switzerland",
+      "ten_day_du": "Manuel Obafemi Akanji",
+      "ten_goi": "Manuel Akanji",
+      "ten_openfootball": [
+        "Manuel Akanji"
+      ]
+    },
+    {
+      "statsbomb_id": 3533,
+      "doi": "Switzerland",
+      "ten_day_du": "Xherdan Shaqiri",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Xherdan Shaqiri"
+      ]
+    },
+    {
+      "statsbomb_id": 3196,
+      "doi": "Tunisia",
+      "ten_day_du": "Wahbi Khazri",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Wahbi Khazri"
+      ]
+    },
+    {
+      "statsbomb_id": 22008,
+      "doi": "United States",
+      "ten_day_du": "Haji Wright",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Haji Wright"
+      ]
+    },
+    {
+      "statsbomb_id": 3377,
+      "doi": "United States",
+      "ten_day_du": "Timothy Weah",
+      "ten_goi": null,
+      "ten_openfootball": [
+        "Timothy Weah"
+      ]
+    },
+    {
+      "statsbomb_id": 5258,
+      "doi": "Uruguay",
+      "ten_day_du": "Giorgian Daniel De Arrascaeta Benedetti",
+      "ten_goi": "Giorgian De Arrascaeta",
+      "ten_openfootball": [
+        "Giorgian De Arrascaeta"
+      ]
+    },
+    {
+      "statsbomb_id": 6399,
+      "doi": "Wales",
+      "ten_day_du": "Gareth Frank Bale",
+      "ten_goi": "Gareth Bale",
+      "ten_openfootball": [
+        "Gareth Bale"
+      ]
+    }
+  ]
+}

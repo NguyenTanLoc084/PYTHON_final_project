@@ -1,0 +1,1370 @@
+[
+  {
+    "date": "2026-12-11",
+    "round": "Matchday 16",
+    "home": "Elche",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 16",
+    "home": "Levante",
+    "away": "Alavés"
+  },
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 16",
+    "home": "Villarreal",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 16",
+    "home": "Málaga",
+    "away": "Barça"
+  },
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 16",
+    "home": "Real Betis",
+    "away": "Santander"
+  },
+  {
+    "date": "2026-12-13",
+    "round": "Matchday 16",
+    "home": "Atleti",
+    "away": "Valencia"
+  },
+  {
+    "date": "2026-12-13",
+    "round": "Matchday 16",
+    "home": "Deportivo",
+    "away": "Athletic"
+  },
+  {
+    "date": "2026-12-13",
+    "round": "Matchday 16",
+    "home": "Real Sociedad",
+    "away": "Getafe"
+  },
+  {
+    "date": "2026-12-13",
+    "round": "Matchday 16",
+    "home": "Real Madrid",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2026-12-14",
+    "round": "Matchday 16",
+    "home": "Espanyol",
+    "away": "Celta"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 17",
+    "home": "Sevilla FC",
+    "away": "Santander"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 17",
+    "home": "Valencia",
+    "away": "Espanyol"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 17",
+    "home": "Osasuna",
+    "away": "Villarreal"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 17",
+    "home": "Barça",
+    "away": "Real Sociedad"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 17",
+    "home": "Rayo Vallecano",
+    "away": "Málaga"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 17",
+    "home": "Celta",
+    "away": "Atleti"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 17",
+    "home": "Getafe",
+    "away": "Levante"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 17",
+    "home": "Alavés",
+    "away": "Elche"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 17",
+    "home": "Deportivo",
+    "away": "Real Madrid"
+  },
+  {
+    "date": "2026-12-21",
+    "round": "Matchday 17",
+    "home": "Athletic",
+    "away": "Real Betis"
+  },
+  {
+    "date": "2027-01-02",
+    "round": "Matchday 18",
+    "home": "Rayo Vallecano",
+    "away": "Atleti"
+  },
+  {
+    "date": "2027-01-02",
+    "round": "Matchday 18",
+    "home": "Levante",
+    "away": "Valencia"
+  },
+  {
+    "date": "2027-01-02",
+    "round": "Matchday 18",
+    "home": "Real Sociedad",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2027-01-02",
+    "round": "Matchday 18",
+    "home": "Espanyol",
+    "away": "Barça"
+  },
+  {
+    "date": "2027-01-03",
+    "round": "Matchday 18",
+    "home": "Villarreal",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2027-01-03",
+    "round": "Matchday 18",
+    "home": "Real Madrid",
+    "away": "Getafe"
+  },
+  {
+    "date": "2027-01-03",
+    "round": "Matchday 18",
+    "home": "Santander",
+    "away": "Athletic"
+  },
+  {
+    "date": "2027-01-03",
+    "round": "Matchday 18",
+    "home": "Málaga",
+    "away": "Elche"
+  },
+  {
+    "date": "2027-01-03",
+    "round": "Matchday 18",
+    "home": "Celta",
+    "away": "Deportivo"
+  },
+  {
+    "date": "2027-01-04",
+    "round": "Matchday 18",
+    "home": "Real Betis",
+    "away": "Alavés"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Athletic",
+    "away": "Villarreal"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Elche",
+    "away": "Getafe"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Real Madrid",
+    "away": "Levante"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Osasuna",
+    "away": "Barça"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Deportivo",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Atleti",
+    "away": "Santander"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Alavés",
+    "away": "Real Sociedad"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Sevilla FC",
+    "away": "Celta"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Espanyol",
+    "away": "Real Betis"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Valencia",
+    "away": "Málaga"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Málaga",
+    "away": "Real Madrid"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Barça",
+    "away": "Elche"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Villarreal",
+    "away": "Alavés"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Santander",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Levante",
+    "away": "Espanyol"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Celta",
+    "away": "Valencia"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Getafe",
+    "away": "Athletic"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Rayo Vallecano",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Real Betis",
+    "away": "Deportivo"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Atleti",
+    "away": "Real Sociedad"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Real Madrid",
+    "away": "Real Betis"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Getafe",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Valencia",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Elche",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Alavés",
+    "away": "Barça"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Real Sociedad",
+    "away": "Málaga"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Santander",
+    "away": "Celta"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Athletic",
+    "away": "Levante"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Espanyol",
+    "away": "Villarreal"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Deportivo",
+    "away": "Atleti"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Real Betis",
+    "away": "Elche"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Rayo Vallecano",
+    "away": "Real Madrid"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Atleti",
+    "away": "Espanyol"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Celta",
+    "away": "Getafe"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Villarreal",
+    "away": "Santander"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Levante",
+    "away": "Real Sociedad"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Barça",
+    "away": "Valencia"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Sevilla FC",
+    "away": "Athletic"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Osasuna",
+    "away": "Deportivo"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Málaga",
+    "away": "Alavés"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Athletic",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Alavés",
+    "away": "Celta"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Real Betis",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Elche",
+    "away": "Levante"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Espanyol",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Getafe",
+    "away": "Villarreal"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Deportivo",
+    "away": "Málaga"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Valencia",
+    "away": "Santander"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Sevilla FC",
+    "away": "Espanyol"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Osasuna",
+    "away": "Atleti"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Celta",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Villarreal",
+    "away": "Barça"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Real Sociedad",
+    "away": "Real Betis"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Elche",
+    "away": "Deportivo"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Valencia",
+    "away": "Alavés"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Levante",
+    "away": "Málaga"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Santander",
+    "away": "Getafe"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Real Madrid",
+    "away": "Athletic"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Alavés",
+    "away": "Santander"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Málaga",
+    "away": "Real Betis"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Villarreal",
+    "away": "Valencia"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Barça",
+    "away": "Levante"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Athletic",
+    "away": "Celta"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Espanyol",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Sevilla FC",
+    "away": "Real Madrid"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Atleti",
+    "away": "Elche"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Deportivo",
+    "away": "Real Sociedad"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Rayo Vallecano",
+    "away": "Getafe"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Celta",
+    "away": "Espanyol"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Levante",
+    "away": "Deportivo"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Málaga",
+    "away": "Atleti"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Osasuna",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Real Madrid",
+    "away": "Valencia"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Getafe",
+    "away": "Alavés"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Athletic",
+    "away": "Barça"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Santander",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Real Betis",
+    "away": "Villarreal"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Real Sociedad",
+    "away": "Elche"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Barça",
+    "away": "Real Betis"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Elche",
+    "away": "Málaga"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Alavés",
+    "away": "Athletic"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Rayo Vallecano",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Sevilla FC",
+    "away": "Real Sociedad"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Atleti",
+    "away": "Celta"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Villarreal",
+    "away": "Real Madrid"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Valencia",
+    "away": "Levante"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Deportivo",
+    "away": "Getafe"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Espanyol",
+    "away": "Santander"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Osasuna",
+    "away": "Celta"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Elche",
+    "away": "Villarreal"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Alavés",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Athletic",
+    "away": "Valencia"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Real Betis",
+    "away": "Levante"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Santander",
+    "away": "Atleti"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Málaga",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Getafe",
+    "away": "Real Sociedad"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Barça",
+    "away": "Deportivo"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Real Madrid",
+    "away": "Espanyol"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Villarreal",
+    "away": "Málaga"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Sevilla FC",
+    "away": "Elche"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Levante",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Celta",
+    "away": "Real Madrid"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Rayo Vallecano",
+    "away": "Barça"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Real Sociedad",
+    "away": "Alavés"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Espanyol",
+    "away": "Athletic"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Santander",
+    "away": "Real Betis"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Valencia",
+    "away": "Deportivo"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Atleti",
+    "away": "Getafe"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Levante",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Barça",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Málaga",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Athletic",
+    "away": "Santander"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Deportivo",
+    "away": "Villarreal"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Real Sociedad",
+    "away": "Valencia"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Elche",
+    "away": "Alavés"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Real Madrid",
+    "away": "Atleti"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Getafe",
+    "away": "Espanyol"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Real Betis",
+    "away": "Celta"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Rayo Vallecano",
+    "away": "Real Sociedad"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Espanyol",
+    "away": "Málaga"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Villarreal",
+    "away": "Athletic"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Alavés",
+    "away": "Real Betis"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Valencia",
+    "away": "Getafe"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Sevilla FC",
+    "away": "Deportivo"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Celta",
+    "away": "Elche"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Santander",
+    "away": "Barça"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Osasuna",
+    "away": "Real Madrid"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Atleti",
+    "away": "Levante"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Atleti",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Barça",
+    "away": "Espanyol"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Levante",
+    "away": "Villarreal"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Real Sociedad",
+    "away": "Santander"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Málaga",
+    "away": "Valencia"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Deportivo",
+    "away": "Celta"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Elche",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Alavés",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Real Betis",
+    "away": "Athletic"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Getafe",
+    "away": "Real Madrid"
+  },
+  {
+    "date": "2027-04-21",
+    "round": "Matchday 33",
+    "home": "Getafe",
+    "away": "Real Betis"
+  },
+  {
+    "date": "2027-04-21",
+    "round": "Matchday 33",
+    "home": "Valencia",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2027-04-21",
+    "round": "Matchday 33",
+    "home": "Celta",
+    "away": "Barça"
+  },
+  {
+    "date": "2027-04-21",
+    "round": "Matchday 33",
+    "home": "Osasuna",
+    "away": "Alavés"
+  },
+  {
+    "date": "2027-04-21",
+    "round": "Matchday 33",
+    "home": "Real Madrid",
+    "away": "Elche"
+  },
+  {
+    "date": "2027-04-21",
+    "round": "Matchday 33",
+    "home": "Athletic",
+    "away": "Deportivo"
+  },
+  {
+    "date": "2027-04-21",
+    "round": "Matchday 33",
+    "home": "Santander",
+    "away": "Málaga"
+  },
+  {
+    "date": "2027-04-21",
+    "round": "Matchday 33",
+    "home": "Villarreal",
+    "away": "Atleti"
+  },
+  {
+    "date": "2027-04-21",
+    "round": "Matchday 33",
+    "home": "Sevilla FC",
+    "away": "Levante"
+  },
+  {
+    "date": "2027-04-21",
+    "round": "Matchday 33",
+    "home": "Espanyol",
+    "away": "Real Sociedad"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Deportivo",
+    "away": "Santander"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Celta",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Real Sociedad",
+    "away": "Athletic"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Barça",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Rayo Vallecano",
+    "away": "Villarreal"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Málaga",
+    "away": "Getafe"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Real Betis",
+    "away": "Valencia"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Elche",
+    "away": "Espanyol"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Levante",
+    "away": "Real Madrid"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Atleti",
+    "away": "Alavés"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Valencia",
+    "away": "Atleti"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Osasuna",
+    "away": "Real Sociedad"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Alavés",
+    "away": "Levante"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Athletic",
+    "away": "Málaga"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Santander",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Rayo Vallecano",
+    "away": "Deportivo"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Real Betis",
+    "away": "Espanyol"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Real Madrid",
+    "away": "Barça"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Getafe",
+    "away": "Elche"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Villarreal",
+    "away": "Celta"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Atleti",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Sevilla FC",
+    "away": "Villarreal"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Real Sociedad",
+    "away": "Barça"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Elche",
+    "away": "Athletic"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Málaga",
+    "away": "Celta"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Deportivo",
+    "away": "Alavés"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Levante",
+    "away": "Getafe"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Espanyol",
+    "away": "Valencia"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Real Madrid",
+    "away": "Santander"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Osasuna",
+    "away": "Real Betis"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Atleti",
+    "away": "Athletic"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Alavés",
+    "away": "Real Madrid"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Sevilla FC",
+    "away": "Getafe"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Villarreal",
+    "away": "Osasuna"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Santander",
+    "away": "Levante"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Deportivo",
+    "away": "Espanyol"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Rayo Vallecano",
+    "away": "Real Betis"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Barça",
+    "away": "Málaga"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Valencia",
+    "away": "Elche"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Celta",
+    "away": "Real Sociedad"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Levante",
+    "away": "Celta"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Real Madrid",
+    "away": "Deportivo"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Real Betis",
+    "away": "Atleti"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Real Sociedad",
+    "away": "Villarreal"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Málaga",
+    "away": "Sevilla FC"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Elche",
+    "away": "Santander"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Athletic",
+    "away": "Rayo Vallecano"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Espanyol",
+    "away": "Alavés"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Getafe",
+    "away": "Barça"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Osasuna",
+    "away": "Valencia"
+  }
+]

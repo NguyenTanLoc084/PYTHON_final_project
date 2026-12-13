@@ -1,0 +1,12 @@
+{
+  "openfootball/bundesliga_2026_27.json": {
+    "downloaded_at": "2026-12-12T06:07:56+00:00",
+    "sha256": "07fab65d4a1de8ce4c8472da9ccf4d1d2b145ecd5abdc5b6d4250a5c119d7681",
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json"
+  },
+  "openfootball/seriea_2026_27.json": {
+    "downloaded_at": "2026-12-12T06:08:34+00:00",
+    "sha256": "721a6c220fecb8208287e41401fa2fce652cd23765ce58a39bf98cdaa3d528ad",
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/it.1.json"
+  }
+}

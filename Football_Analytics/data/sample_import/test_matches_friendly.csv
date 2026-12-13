@@ -1,0 +1,4 @@
+competition_id,date,stage,home_id,away_id,home_score,away_score
+fd:pl:2026-27,2026-12-20,Friendly,fd:team:57,fd:team:61,2,1
+fd:pl:2026-27,2026-12-21,Friendly,fd:team:58,fd:team:402,3,1
+fd:pl:2026-27,2026-12-22,Friendly,fd:team:397,fd:team:1044,1,1

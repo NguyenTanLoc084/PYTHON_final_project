@@ -1,0 +1,1436 @@
+[
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 15",
+    "home": "Cagliari",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 15",
+    "home": "Lecce",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 15",
+    "home": "Como 1907",
+    "away": "Bologna"
+  },
+  {
+    "date": "2026-12-13",
+    "round": "Matchday 15",
+    "home": "Lazio",
+    "away": "Roma"
+  },
+  {
+    "date": "2026-12-13",
+    "round": "Matchday 15",
+    "home": "Inter",
+    "away": "Torino"
+  },
+  {
+    "date": "2026-12-13",
+    "round": "Matchday 15",
+    "home": "Parma",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2026-12-13",
+    "round": "Matchday 15",
+    "home": "Napoli",
+    "away": "Milan"
+  },
+  {
+    "date": "2026-12-14",
+    "round": "Matchday 15",
+    "home": "Atalanta",
+    "away": "Genoa"
+  },
+  {
+    "date": "2026-12-14",
+    "round": "Matchday 15",
+    "home": "Juventus",
+    "away": "Monza"
+  },
+  {
+    "date": "2026-12-18",
+    "round": "Matchday 16",
+    "home": "Frosinone",
+    "away": "Lazio"
+  },
+  {
+    "date": "2026-12-18",
+    "round": "Matchday 16",
+    "home": "Lecce",
+    "away": "Inter"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 16",
+    "home": "Sassuolo",
+    "away": "Parma"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 16",
+    "home": "Milan",
+    "away": "Como 1907"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 16",
+    "home": "Roma",
+    "away": "Juventus"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 16",
+    "home": "Fiorentina",
+    "away": "Bologna"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 16",
+    "home": "Torino",
+    "away": "Cagliari"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 16",
+    "home": "Venezia FC",
+    "away": "Monza"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 16",
+    "home": "Genoa",
+    "away": "Udinese"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 16",
+    "home": "Atalanta",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-01-02",
+    "round": "Matchday 17",
+    "home": "Cagliari",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-01-02",
+    "round": "Matchday 17",
+    "home": "Torino",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-01-02",
+    "round": "Matchday 17",
+    "home": "Fiorentina",
+    "away": "Lazio"
+  },
+  {
+    "date": "2027-01-02",
+    "round": "Matchday 17",
+    "home": "Roma",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-01-02",
+    "round": "Matchday 17",
+    "home": "Monza",
+    "away": "Milan"
+  },
+  {
+    "date": "2027-01-03",
+    "round": "Matchday 17",
+    "home": "Inter",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2027-01-03",
+    "round": "Matchday 17",
+    "home": "Udinese",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-01-03",
+    "round": "Matchday 17",
+    "home": "Como 1907",
+    "away": "Lecce"
+  },
+  {
+    "date": "2027-01-03",
+    "round": "Matchday 17",
+    "home": "Parma",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-01-03",
+    "round": "Matchday 17",
+    "home": "Bologna",
+    "away": "Juventus"
+  },
+  {
+    "date": "2027-01-05",
+    "round": "Matchday 18",
+    "home": "Genoa",
+    "away": "Monza"
+  },
+  {
+    "date": "2027-01-05",
+    "round": "Matchday 18",
+    "home": "Venezia FC",
+    "away": "Roma"
+  },
+  {
+    "date": "2027-01-05",
+    "round": "Matchday 18",
+    "home": "Milan",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2027-01-06",
+    "round": "Matchday 18",
+    "home": "Juventus",
+    "away": "Torino"
+  },
+  {
+    "date": "2027-01-06",
+    "round": "Matchday 18",
+    "home": "Frosinone",
+    "away": "Bologna"
+  },
+  {
+    "date": "2027-01-06",
+    "round": "Matchday 18",
+    "home": "Lecce",
+    "away": "Parma"
+  },
+  {
+    "date": "2027-01-06",
+    "round": "Matchday 18",
+    "home": "Atalanta",
+    "away": "Como 1907"
+  },
+  {
+    "date": "2027-01-06",
+    "round": "Matchday 18",
+    "home": "Lazio",
+    "away": "Inter"
+  },
+  {
+    "date": "2027-01-07",
+    "round": "Matchday 18",
+    "home": "Sassuolo",
+    "away": "Udinese"
+  },
+  {
+    "date": "2027-01-07",
+    "round": "Matchday 18",
+    "home": "Napoli",
+    "away": "Cagliari"
+  },
+  {
+    "date": "2027-01-09",
+    "round": "Matchday 19",
+    "home": "Monza",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-01-09",
+    "round": "Matchday 19",
+    "home": "Roma",
+    "away": "Milan"
+  },
+  {
+    "date": "2027-01-09",
+    "round": "Matchday 19",
+    "home": "Bologna",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Como 1907",
+    "away": "Lazio"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Fiorentina",
+    "away": "Lecce"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Parma",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Torino",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 19",
+    "home": "Inter",
+    "away": "Juventus"
+  },
+  {
+    "date": "2027-01-11",
+    "round": "Matchday 19",
+    "home": "Cagliari",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2027-01-11",
+    "round": "Matchday 19",
+    "home": "Udinese",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Milan",
+    "away": "Torino"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Parma",
+    "away": "Inter"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Juventus",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Lecce",
+    "away": "Udinese"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Cagliari",
+    "away": "Como 1907"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Sassuolo",
+    "away": "Monza"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Napoli",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Lazio",
+    "away": "Bologna"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Venezia FC",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 20",
+    "home": "Atalanta",
+    "away": "Roma"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Lecce",
+    "away": "Torino"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Juventus",
+    "away": "Cagliari"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Inter",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Fiorentina",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Frosinone",
+    "away": "Milan"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Roma",
+    "away": "Udinese"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Bologna",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Genoa",
+    "away": "Parma"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Como 1907",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 21",
+    "home": "Monza",
+    "away": "Lazio"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Milan",
+    "away": "Juventus"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Monza",
+    "away": "Roma"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Torino",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Udinese",
+    "away": "Bologna"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Sassuolo",
+    "away": "Como 1907"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Genoa",
+    "away": "Lecce"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Cagliari",
+    "away": "Parma"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Atalanta",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Lazio",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-01-31",
+    "round": "Matchday 22",
+    "home": "Napoli",
+    "away": "Inter"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Juventus",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Inter",
+    "away": "Cagliari"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Como 1907",
+    "away": "Monza"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Lecce",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Venezia FC",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Roma",
+    "away": "Torino"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Atalanta",
+    "away": "Lazio"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Parma",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Bologna",
+    "away": "Milan"
+  },
+  {
+    "date": "2027-02-07",
+    "round": "Matchday 23",
+    "home": "Fiorentina",
+    "away": "Udinese"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Napoli",
+    "away": "Juventus"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Monza",
+    "away": "Lecce"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Torino",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Frosinone",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Bologna",
+    "away": "Como 1907"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Roma",
+    "away": "Parma"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Udinese",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Genoa",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Cagliari",
+    "away": "Lazio"
+  },
+  {
+    "date": "2027-02-14",
+    "round": "Matchday 24",
+    "home": "Inter",
+    "away": "Milan"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Como 1907",
+    "away": "Torino"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Atalanta",
+    "away": "Monza"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Udinese",
+    "away": "Parma"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Juventus",
+    "away": "Bologna"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Fiorentina",
+    "away": "Inter"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Sassuolo",
+    "away": "Roma"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Milan",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Venezia FC",
+    "away": "Cagliari"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Lecce",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-02-21",
+    "round": "Matchday 25",
+    "home": "Lazio",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Inter",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Cagliari",
+    "away": "Udinese"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Parma",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Genoa",
+    "away": "Lazio"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Roma",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Como 1907",
+    "away": "Milan"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Torino",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Bologna",
+    "away": "Lecce"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Monza",
+    "away": "Juventus"
+  },
+  {
+    "date": "2027-02-28",
+    "round": "Matchday 26",
+    "home": "Frosinone",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Udinese",
+    "away": "Inter"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Atalanta",
+    "away": "Torino"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Napoli",
+    "away": "Parma"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Lecce",
+    "away": "Como 1907"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Lazio",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Sassuolo",
+    "away": "Bologna"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Monza",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Fiorentina",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Milan",
+    "away": "Cagliari"
+  },
+  {
+    "date": "2027-03-07",
+    "round": "Matchday 27",
+    "home": "Juventus",
+    "away": "Roma"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Bologna",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Cagliari",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Milan",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Genoa",
+    "away": "Roma"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Parma",
+    "away": "Lecce"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Torino",
+    "away": "Inter"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Frosinone",
+    "away": "Monza"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Como 1907",
+    "away": "Udinese"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Lazio",
+    "away": "Juventus"
+  },
+  {
+    "date": "2027-03-14",
+    "round": "Matchday 28",
+    "home": "Venezia FC",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Napoli",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Udinese",
+    "away": "Torino"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Juventus",
+    "away": "Como 1907"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Fiorentina",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Parma",
+    "away": "Lazio"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Sassuolo",
+    "away": "Cagliari"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Monza",
+    "away": "Bologna"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Inter",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Roma",
+    "away": "Lecce"
+  },
+  {
+    "date": "2027-03-21",
+    "round": "Matchday 29",
+    "home": "Atalanta",
+    "away": "Milan"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Lecce",
+    "away": "Lazio"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Cagliari",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Como 1907",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Sassuolo",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Roma",
+    "away": "Bologna"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Milan",
+    "away": "Monza"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Genoa",
+    "away": "Inter"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Torino",
+    "away": "Juventus"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Venezia FC",
+    "away": "Parma"
+  },
+  {
+    "date": "2027-04-04",
+    "round": "Matchday 30",
+    "home": "Frosinone",
+    "away": "Udinese"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Juventus",
+    "away": "Lecce"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Napoli",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Fiorentina",
+    "away": "Milan"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Lazio",
+    "away": "Torino"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Cagliari",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Parma",
+    "away": "Como 1907"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Bologna",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Frosinone",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Inter",
+    "away": "Roma"
+  },
+  {
+    "date": "2027-04-11",
+    "round": "Matchday 31",
+    "home": "Udinese",
+    "away": "Monza"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Monza",
+    "away": "Inter"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Fiorentina",
+    "away": "Parma"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Roma",
+    "away": "Lazio"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Como 1907",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Sassuolo",
+    "away": "Lecce"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Bologna",
+    "away": "Cagliari"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Atalanta",
+    "away": "Udinese"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Venezia FC",
+    "away": "Juventus"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Milan",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-04-18",
+    "round": "Matchday 32",
+    "home": "Torino",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-04-25",
+    "round": "Matchday 33",
+    "home": "Frosinone",
+    "away": "Roma"
+  },
+  {
+    "date": "2027-04-25",
+    "round": "Matchday 33",
+    "home": "Cagliari",
+    "away": "Monza"
+  },
+  {
+    "date": "2027-04-25",
+    "round": "Matchday 33",
+    "home": "Napoli",
+    "away": "Udinese"
+  },
+  {
+    "date": "2027-04-25",
+    "round": "Matchday 33",
+    "home": "Parma",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-04-25",
+    "round": "Matchday 33",
+    "home": "Lazio",
+    "away": "Como 1907"
+  },
+  {
+    "date": "2027-04-25",
+    "round": "Matchday 33",
+    "home": "Juventus",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2027-04-25",
+    "round": "Matchday 33",
+    "home": "Genoa",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2027-04-25",
+    "round": "Matchday 33",
+    "home": "Lecce",
+    "away": "Milan"
+  },
+  {
+    "date": "2027-04-25",
+    "round": "Matchday 33",
+    "home": "Venezia FC",
+    "away": "Torino"
+  },
+  {
+    "date": "2027-04-25",
+    "round": "Matchday 33",
+    "home": "Inter",
+    "away": "Bologna"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Atalanta",
+    "away": "Juventus"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Torino",
+    "away": "Parma"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Milan",
+    "away": "Lazio"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Udinese",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Sassuolo",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Bologna",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Como 1907",
+    "away": "Inter"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Monza",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Lecce",
+    "away": "Cagliari"
+  },
+  {
+    "date": "2027-05-02",
+    "round": "Matchday 34",
+    "home": "Roma",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Parma",
+    "away": "Milan"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Genoa",
+    "away": "Cagliari"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Lazio",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Napoli",
+    "away": "Monza"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Inter",
+    "away": "Lecce"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Venezia FC",
+    "away": "Como 1907"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Udinese",
+    "away": "Juventus"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Torino",
+    "away": "Bologna"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Frosinone",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-05-09",
+    "round": "Matchday 35",
+    "home": "Fiorentina",
+    "away": "Roma"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Napoli",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Lecce",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Lazio",
+    "away": "Udinese"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Bologna",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Como 1907",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Juventus",
+    "away": "Inter"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Sassuolo",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Monza",
+    "away": "Parma"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Milan",
+    "away": "Roma"
+  },
+  {
+    "date": "2027-05-16",
+    "round": "Matchday 36",
+    "home": "Cagliari",
+    "away": "Torino"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Roma",
+    "away": "Como 1907"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Parma",
+    "away": "Juventus"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Torino",
+    "away": "Napoli"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Atalanta",
+    "away": "Lecce"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Inter",
+    "away": "Lazio"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Udinese",
+    "away": "Sassuolo"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Frosinone",
+    "away": "Cagliari"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Fiorentina",
+    "away": "Monza"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Venezia FC",
+    "away": "Milan"
+  },
+  {
+    "date": "2027-05-23",
+    "round": "Matchday 37",
+    "home": "Genoa",
+    "away": "Bologna"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Milan",
+    "away": "Udinese"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Juventus",
+    "away": "Frosinone"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Monza",
+    "away": "Torino"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Sassuolo",
+    "away": "Inter"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Cagliari",
+    "away": "Roma"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Lazio",
+    "away": "Fiorentina"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Como 1907",
+    "away": "Genoa"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Napoli",
+    "away": "Atalanta"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Lecce",
+    "away": "Venezia FC"
+  },
+  {
+    "date": "2027-05-30",
+    "round": "Matchday 38",
+    "home": "Bologna",
+    "away": "Parma"
+  }
+]

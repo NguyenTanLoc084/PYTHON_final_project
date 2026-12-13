@@ -1,0 +1,1190 @@
+[
+  {
+    "date": "2026-12-11",
+    "round": "Matchday 13",
+    "home": "HSV",
+    "away": "Schalke"
+  },
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 13",
+    "home": "SC Paderborn",
+    "away": "Elversberg"
+  },
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 13",
+    "home": "Stuttgart",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 13",
+    "home": "Dortmund",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 13",
+    "home": "1. FC Köln",
+    "away": "RB Leipzig"
+  },
+  {
+    "date": "2026-12-12",
+    "round": "Matchday 13",
+    "home": "M'gladbach",
+    "away": "Frankfurt"
+  },
+  {
+    "date": "2026-12-13",
+    "round": "Matchday 13",
+    "home": "Mainz",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2026-12-13",
+    "round": "Matchday 13",
+    "home": "Hoffenheim",
+    "away": "Bayern"
+  },
+  {
+    "date": "2026-12-13",
+    "round": "Matchday 13",
+    "home": "Bremen",
+    "away": "Leverkusen"
+  },
+  {
+    "date": "2026-12-18",
+    "round": "Matchday 14",
+    "home": "Bayern",
+    "away": "Bremen"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 14",
+    "home": "Elversberg",
+    "away": "HSV"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 14",
+    "home": "Leverkusen",
+    "away": "Frankfurt"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 14",
+    "home": "Mainz",
+    "away": "1. FC Köln"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 14",
+    "home": "Augsburg",
+    "away": "SC Paderborn"
+  },
+  {
+    "date": "2026-12-19",
+    "round": "Matchday 14",
+    "home": "RB Leipzig",
+    "away": "Dortmund"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 14",
+    "home": "Freiburg",
+    "away": "Stuttgart"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 14",
+    "home": "Union Berlin",
+    "away": "Hoffenheim"
+  },
+  {
+    "date": "2026-12-20",
+    "round": "Matchday 14",
+    "home": "Schalke",
+    "away": "M'gladbach"
+  },
+  {
+    "date": "2027-01-08",
+    "round": "Matchday 15",
+    "home": "Dortmund",
+    "away": "Mainz"
+  },
+  {
+    "date": "2027-01-09",
+    "round": "Matchday 15",
+    "home": "Stuttgart",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2027-01-09",
+    "round": "Matchday 15",
+    "home": "1. FC Köln",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2027-01-09",
+    "round": "Matchday 15",
+    "home": "Frankfurt",
+    "away": "Schalke"
+  },
+  {
+    "date": "2027-01-09",
+    "round": "Matchday 15",
+    "home": "Hoffenheim",
+    "away": "Elversberg"
+  },
+  {
+    "date": "2027-01-09",
+    "round": "Matchday 15",
+    "home": "SC Paderborn",
+    "away": "RB Leipzig"
+  },
+  {
+    "date": "2027-01-09",
+    "round": "Matchday 15",
+    "home": "M'gladbach",
+    "away": "Bayern"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 15",
+    "home": "Bremen",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2027-01-10",
+    "round": "Matchday 15",
+    "home": "HSV",
+    "away": "Leverkusen"
+  },
+  {
+    "date": "2027-01-12",
+    "round": "Matchday 16",
+    "home": "RB Leipzig",
+    "away": "Stuttgart"
+  },
+  {
+    "date": "2027-01-12",
+    "round": "Matchday 16",
+    "home": "Mainz",
+    "away": "Hoffenheim"
+  },
+  {
+    "date": "2027-01-12",
+    "round": "Matchday 16",
+    "home": "Augsburg",
+    "away": "M'gladbach"
+  },
+  {
+    "date": "2027-01-12",
+    "round": "Matchday 16",
+    "home": "1. FC Köln",
+    "away": "Dortmund"
+  },
+  {
+    "date": "2027-01-13",
+    "round": "Matchday 16",
+    "home": "Elversberg",
+    "away": "Frankfurt"
+  },
+  {
+    "date": "2027-01-13",
+    "round": "Matchday 16",
+    "home": "Freiburg",
+    "away": "HSV"
+  },
+  {
+    "date": "2027-01-13",
+    "round": "Matchday 16",
+    "home": "Union Berlin",
+    "away": "SC Paderborn"
+  },
+  {
+    "date": "2027-01-13",
+    "round": "Matchday 16",
+    "home": "Bayern",
+    "away": "Leverkusen"
+  },
+  {
+    "date": "2027-01-14",
+    "round": "Matchday 16",
+    "home": "Schalke",
+    "away": "Bremen"
+  },
+  {
+    "date": "2027-01-15",
+    "round": "Matchday 17",
+    "home": "Stuttgart",
+    "away": "Mainz"
+  },
+  {
+    "date": "2027-01-16",
+    "round": "Matchday 17",
+    "home": "SC Paderborn",
+    "away": "1. FC Köln"
+  },
+  {
+    "date": "2027-01-16",
+    "round": "Matchday 17",
+    "home": "Hoffenheim",
+    "away": "RB Leipzig"
+  },
+  {
+    "date": "2027-01-16",
+    "round": "Matchday 17",
+    "home": "HSV",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2027-01-16",
+    "round": "Matchday 17",
+    "home": "M'gladbach",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2027-01-16",
+    "round": "Matchday 17",
+    "home": "Dortmund",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2027-01-16",
+    "round": "Matchday 17",
+    "home": "Frankfurt",
+    "away": "Bayern"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 17",
+    "home": "Bremen",
+    "away": "Elversberg"
+  },
+  {
+    "date": "2027-01-17",
+    "round": "Matchday 17",
+    "home": "Leverkusen",
+    "away": "Schalke"
+  },
+  {
+    "date": "2027-01-22",
+    "round": "Matchday 18",
+    "home": "Bremen",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2027-01-23",
+    "round": "Matchday 18",
+    "home": "SC Paderborn",
+    "away": "Mainz"
+  },
+  {
+    "date": "2027-01-23",
+    "round": "Matchday 18",
+    "home": "Schalke",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2027-01-23",
+    "round": "Matchday 18",
+    "home": "Stuttgart",
+    "away": "Bayern"
+  },
+  {
+    "date": "2027-01-23",
+    "round": "Matchday 18",
+    "home": "M'gladbach",
+    "away": "RB Leipzig"
+  },
+  {
+    "date": "2027-01-23",
+    "round": "Matchday 18",
+    "home": "HSV",
+    "away": "Dortmund"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 18",
+    "home": "Frankfurt",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 18",
+    "home": "Leverkusen",
+    "away": "Elversberg"
+  },
+  {
+    "date": "2027-01-24",
+    "round": "Matchday 18",
+    "home": "Hoffenheim",
+    "away": "1. FC Köln"
+  },
+  {
+    "date": "2027-01-30",
+    "round": "Matchday 19",
+    "home": "Elversberg",
+    "away": "M'gladbach"
+  },
+  {
+    "date": "2027-01-30",
+    "round": "Matchday 19",
+    "home": "Augsburg",
+    "away": "Frankfurt"
+  },
+  {
+    "date": "2027-01-30",
+    "round": "Matchday 19",
+    "home": "Mainz",
+    "away": "HSV"
+  },
+  {
+    "date": "2027-01-30",
+    "round": "Matchday 19",
+    "home": "RB Leipzig",
+    "away": "Bremen"
+  },
+  {
+    "date": "2027-01-30",
+    "round": "Matchday 19",
+    "home": "1. FC Köln",
+    "away": "Stuttgart"
+  },
+  {
+    "date": "2027-01-30",
+    "round": "Matchday 19",
+    "home": "Union Berlin",
+    "away": "Leverkusen"
+  },
+  {
+    "date": "2027-01-30",
+    "round": "Matchday 19",
+    "home": "Freiburg",
+    "away": "SC Paderborn"
+  },
+  {
+    "date": "2027-01-30",
+    "round": "Matchday 19",
+    "home": "Dortmund",
+    "away": "Hoffenheim"
+  },
+  {
+    "date": "2027-01-30",
+    "round": "Matchday 19",
+    "home": "Bayern",
+    "away": "Schalke"
+  },
+  {
+    "date": "2027-02-06",
+    "round": "Matchday 20",
+    "home": "Frankfurt",
+    "away": "Mainz"
+  },
+  {
+    "date": "2027-02-06",
+    "round": "Matchday 20",
+    "home": "M'gladbach",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2027-02-06",
+    "round": "Matchday 20",
+    "home": "Schalke",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2027-02-06",
+    "round": "Matchday 20",
+    "home": "HSV",
+    "away": "RB Leipzig"
+  },
+  {
+    "date": "2027-02-06",
+    "round": "Matchday 20",
+    "home": "Leverkusen",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2027-02-06",
+    "round": "Matchday 20",
+    "home": "Bremen",
+    "away": "1. FC Köln"
+  },
+  {
+    "date": "2027-02-06",
+    "round": "Matchday 20",
+    "home": "Stuttgart",
+    "away": "Hoffenheim"
+  },
+  {
+    "date": "2027-02-06",
+    "round": "Matchday 20",
+    "home": "Bayern",
+    "away": "Elversberg"
+  },
+  {
+    "date": "2027-02-06",
+    "round": "Matchday 20",
+    "home": "SC Paderborn",
+    "away": "Dortmund"
+  },
+  {
+    "date": "2027-02-13",
+    "round": "Matchday 21",
+    "home": "1. FC Köln",
+    "away": "HSV"
+  },
+  {
+    "date": "2027-02-13",
+    "round": "Matchday 21",
+    "home": "Mainz",
+    "away": "M'gladbach"
+  },
+  {
+    "date": "2027-02-13",
+    "round": "Matchday 21",
+    "home": "Union Berlin",
+    "away": "Bayern"
+  },
+  {
+    "date": "2027-02-13",
+    "round": "Matchday 21",
+    "home": "Elversberg",
+    "away": "Schalke"
+  },
+  {
+    "date": "2027-02-13",
+    "round": "Matchday 21",
+    "home": "Dortmund",
+    "away": "Stuttgart"
+  },
+  {
+    "date": "2027-02-13",
+    "round": "Matchday 21",
+    "home": "Hoffenheim",
+    "away": "SC Paderborn"
+  },
+  {
+    "date": "2027-02-13",
+    "round": "Matchday 21",
+    "home": "Freiburg",
+    "away": "Frankfurt"
+  },
+  {
+    "date": "2027-02-13",
+    "round": "Matchday 21",
+    "home": "Augsburg",
+    "away": "Bremen"
+  },
+  {
+    "date": "2027-02-13",
+    "round": "Matchday 21",
+    "home": "RB Leipzig",
+    "away": "Leverkusen"
+  },
+  {
+    "date": "2027-02-20",
+    "round": "Matchday 22",
+    "home": "Schalke",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2027-02-20",
+    "round": "Matchday 22",
+    "home": "Stuttgart",
+    "away": "SC Paderborn"
+  },
+  {
+    "date": "2027-02-20",
+    "round": "Matchday 22",
+    "home": "M'gladbach",
+    "away": "1. FC Köln"
+  },
+  {
+    "date": "2027-02-20",
+    "round": "Matchday 22",
+    "home": "Bremen",
+    "away": "Dortmund"
+  },
+  {
+    "date": "2027-02-20",
+    "round": "Matchday 22",
+    "home": "HSV",
+    "away": "Hoffenheim"
+  },
+  {
+    "date": "2027-02-20",
+    "round": "Matchday 22",
+    "home": "Leverkusen",
+    "away": "Mainz"
+  },
+  {
+    "date": "2027-02-20",
+    "round": "Matchday 22",
+    "home": "Frankfurt",
+    "away": "RB Leipzig"
+  },
+  {
+    "date": "2027-02-20",
+    "round": "Matchday 22",
+    "home": "Bayern",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2027-02-20",
+    "round": "Matchday 22",
+    "home": "Elversberg",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2027-02-27",
+    "round": "Matchday 23",
+    "home": "Stuttgart",
+    "away": "HSV"
+  },
+  {
+    "date": "2027-02-27",
+    "round": "Matchday 23",
+    "home": "1. FC Köln",
+    "away": "Frankfurt"
+  },
+  {
+    "date": "2027-02-27",
+    "round": "Matchday 23",
+    "home": "Freiburg",
+    "away": "Leverkusen"
+  },
+  {
+    "date": "2027-02-27",
+    "round": "Matchday 23",
+    "home": "Augsburg",
+    "away": "Elversberg"
+  },
+  {
+    "date": "2027-02-27",
+    "round": "Matchday 23",
+    "home": "Mainz",
+    "away": "Schalke"
+  },
+  {
+    "date": "2027-02-27",
+    "round": "Matchday 23",
+    "home": "Hoffenheim",
+    "away": "M'gladbach"
+  },
+  {
+    "date": "2027-02-27",
+    "round": "Matchday 23",
+    "home": "SC Paderborn",
+    "away": "Bremen"
+  },
+  {
+    "date": "2027-02-27",
+    "round": "Matchday 23",
+    "home": "RB Leipzig",
+    "away": "Bayern"
+  },
+  {
+    "date": "2027-02-27",
+    "round": "Matchday 23",
+    "home": "Dortmund",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2027-03-03",
+    "round": "Matchday 24",
+    "home": "Frankfurt",
+    "away": "Dortmund"
+  },
+  {
+    "date": "2027-03-03",
+    "round": "Matchday 24",
+    "home": "Schalke",
+    "away": "1. FC Köln"
+  },
+  {
+    "date": "2027-03-03",
+    "round": "Matchday 24",
+    "home": "Leverkusen",
+    "away": "Hoffenheim"
+  },
+  {
+    "date": "2027-03-03",
+    "round": "Matchday 24",
+    "home": "Bayern",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2027-03-03",
+    "round": "Matchday 24",
+    "home": "Bremen",
+    "away": "Mainz"
+  },
+  {
+    "date": "2027-03-03",
+    "round": "Matchday 24",
+    "home": "Union Berlin",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2027-03-03",
+    "round": "Matchday 24",
+    "home": "Elversberg",
+    "away": "RB Leipzig"
+  },
+  {
+    "date": "2027-03-03",
+    "round": "Matchday 24",
+    "home": "M'gladbach",
+    "away": "Stuttgart"
+  },
+  {
+    "date": "2027-03-03",
+    "round": "Matchday 24",
+    "home": "HSV",
+    "away": "SC Paderborn"
+  },
+  {
+    "date": "2027-03-06",
+    "round": "Matchday 25",
+    "home": "Dortmund",
+    "away": "Bayern"
+  },
+  {
+    "date": "2027-03-06",
+    "round": "Matchday 25",
+    "home": "Freiburg",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2027-03-06",
+    "round": "Matchday 25",
+    "home": "Mainz",
+    "away": "Elversberg"
+  },
+  {
+    "date": "2027-03-06",
+    "round": "Matchday 25",
+    "home": "HSV",
+    "away": "Frankfurt"
+  },
+  {
+    "date": "2027-03-06",
+    "round": "Matchday 25",
+    "home": "Stuttgart",
+    "away": "Leverkusen"
+  },
+  {
+    "date": "2027-03-06",
+    "round": "Matchday 25",
+    "home": "RB Leipzig",
+    "away": "Schalke"
+  },
+  {
+    "date": "2027-03-06",
+    "round": "Matchday 25",
+    "home": "SC Paderborn",
+    "away": "M'gladbach"
+  },
+  {
+    "date": "2027-03-06",
+    "round": "Matchday 25",
+    "home": "1. FC Köln",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2027-03-06",
+    "round": "Matchday 25",
+    "home": "Hoffenheim",
+    "away": "Bremen"
+  },
+  {
+    "date": "2027-03-13",
+    "round": "Matchday 26",
+    "home": "Union Berlin",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2027-03-13",
+    "round": "Matchday 26",
+    "home": "Elversberg",
+    "away": "Dortmund"
+  },
+  {
+    "date": "2027-03-13",
+    "round": "Matchday 26",
+    "home": "Frankfurt",
+    "away": "SC Paderborn"
+  },
+  {
+    "date": "2027-03-13",
+    "round": "Matchday 26",
+    "home": "Augsburg",
+    "away": "RB Leipzig"
+  },
+  {
+    "date": "2027-03-13",
+    "round": "Matchday 26",
+    "home": "M'gladbach",
+    "away": "HSV"
+  },
+  {
+    "date": "2027-03-13",
+    "round": "Matchday 26",
+    "home": "Bremen",
+    "away": "Stuttgart"
+  },
+  {
+    "date": "2027-03-13",
+    "round": "Matchday 26",
+    "home": "Schalke",
+    "away": "Hoffenheim"
+  },
+  {
+    "date": "2027-03-13",
+    "round": "Matchday 26",
+    "home": "Bayern",
+    "away": "Mainz"
+  },
+  {
+    "date": "2027-03-13",
+    "round": "Matchday 26",
+    "home": "Leverkusen",
+    "away": "1. FC Köln"
+  },
+  {
+    "date": "2027-03-20",
+    "round": "Matchday 27",
+    "home": "1. FC Köln",
+    "away": "Bayern"
+  },
+  {
+    "date": "2027-03-20",
+    "round": "Matchday 27",
+    "home": "Hoffenheim",
+    "away": "Frankfurt"
+  },
+  {
+    "date": "2027-03-20",
+    "round": "Matchday 27",
+    "home": "Dortmund",
+    "away": "M'gladbach"
+  },
+  {
+    "date": "2027-03-20",
+    "round": "Matchday 27",
+    "home": "Mainz",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2027-03-20",
+    "round": "Matchday 27",
+    "home": "Stuttgart",
+    "away": "Schalke"
+  },
+  {
+    "date": "2027-03-20",
+    "round": "Matchday 27",
+    "home": "RB Leipzig",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2027-03-20",
+    "round": "Matchday 27",
+    "home": "Freiburg",
+    "away": "Elversberg"
+  },
+  {
+    "date": "2027-03-20",
+    "round": "Matchday 27",
+    "home": "HSV",
+    "away": "Bremen"
+  },
+  {
+    "date": "2027-03-20",
+    "round": "Matchday 27",
+    "home": "SC Paderborn",
+    "away": "Leverkusen"
+  },
+  {
+    "date": "2027-04-03",
+    "round": "Matchday 28",
+    "home": "RB Leipzig",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2027-04-03",
+    "round": "Matchday 28",
+    "home": "Elversberg",
+    "away": "1. FC Köln"
+  },
+  {
+    "date": "2027-04-03",
+    "round": "Matchday 28",
+    "home": "Bayern",
+    "away": "HSV"
+  },
+  {
+    "date": "2027-04-03",
+    "round": "Matchday 28",
+    "home": "Augsburg",
+    "away": "Hoffenheim"
+  },
+  {
+    "date": "2027-04-03",
+    "round": "Matchday 28",
+    "home": "M'gladbach",
+    "away": "Bremen"
+  },
+  {
+    "date": "2027-04-03",
+    "round": "Matchday 28",
+    "home": "Frankfurt",
+    "away": "Stuttgart"
+  },
+  {
+    "date": "2027-04-03",
+    "round": "Matchday 28",
+    "home": "Union Berlin",
+    "away": "Mainz"
+  },
+  {
+    "date": "2027-04-03",
+    "round": "Matchday 28",
+    "home": "Leverkusen",
+    "away": "Dortmund"
+  },
+  {
+    "date": "2027-04-03",
+    "round": "Matchday 28",
+    "home": "Schalke",
+    "away": "SC Paderborn"
+  },
+  {
+    "date": "2027-04-10",
+    "round": "Matchday 29",
+    "home": "Stuttgart",
+    "away": "Elversberg"
+  },
+  {
+    "date": "2027-04-10",
+    "round": "Matchday 29",
+    "home": "SC Paderborn",
+    "away": "Bayern"
+  },
+  {
+    "date": "2027-04-10",
+    "round": "Matchday 29",
+    "home": "Hoffenheim",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2027-04-10",
+    "round": "Matchday 29",
+    "home": "Mainz",
+    "away": "RB Leipzig"
+  },
+  {
+    "date": "2027-04-10",
+    "round": "Matchday 29",
+    "home": "Bremen",
+    "away": "Frankfurt"
+  },
+  {
+    "date": "2027-04-10",
+    "round": "Matchday 29",
+    "home": "Dortmund",
+    "away": "Schalke"
+  },
+  {
+    "date": "2027-04-10",
+    "round": "Matchday 29",
+    "home": "HSV",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2027-04-10",
+    "round": "Matchday 29",
+    "home": "M'gladbach",
+    "away": "Leverkusen"
+  },
+  {
+    "date": "2027-04-10",
+    "round": "Matchday 29",
+    "home": "1. FC Köln",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2027-04-17",
+    "round": "Matchday 30",
+    "home": "Leverkusen",
+    "away": "Bremen"
+  },
+  {
+    "date": "2027-04-17",
+    "round": "Matchday 30",
+    "home": "Frankfurt",
+    "away": "M'gladbach"
+  },
+  {
+    "date": "2027-04-17",
+    "round": "Matchday 30",
+    "home": "Union Berlin",
+    "away": "Stuttgart"
+  },
+  {
+    "date": "2027-04-17",
+    "round": "Matchday 30",
+    "home": "Bayern",
+    "away": "Hoffenheim"
+  },
+  {
+    "date": "2027-04-17",
+    "round": "Matchday 30",
+    "home": "Schalke",
+    "away": "HSV"
+  },
+  {
+    "date": "2027-04-17",
+    "round": "Matchday 30",
+    "home": "Elversberg",
+    "away": "SC Paderborn"
+  },
+  {
+    "date": "2027-04-17",
+    "round": "Matchday 30",
+    "home": "Augsburg",
+    "away": "Dortmund"
+  },
+  {
+    "date": "2027-04-17",
+    "round": "Matchday 30",
+    "home": "Freiburg",
+    "away": "Mainz"
+  },
+  {
+    "date": "2027-04-17",
+    "round": "Matchday 30",
+    "home": "RB Leipzig",
+    "away": "1. FC Köln"
+  },
+  {
+    "date": "2027-04-24",
+    "round": "Matchday 31",
+    "home": "Bremen",
+    "away": "Bayern"
+  },
+  {
+    "date": "2027-04-24",
+    "round": "Matchday 31",
+    "home": "1. FC Köln",
+    "away": "Mainz"
+  },
+  {
+    "date": "2027-04-24",
+    "round": "Matchday 31",
+    "home": "HSV",
+    "away": "Elversberg"
+  },
+  {
+    "date": "2027-04-24",
+    "round": "Matchday 31",
+    "home": "Dortmund",
+    "away": "RB Leipzig"
+  },
+  {
+    "date": "2027-04-24",
+    "round": "Matchday 31",
+    "home": "Hoffenheim",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2027-04-24",
+    "round": "Matchday 31",
+    "home": "SC Paderborn",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2027-04-24",
+    "round": "Matchday 31",
+    "home": "Stuttgart",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2027-04-24",
+    "round": "Matchday 31",
+    "home": "M'gladbach",
+    "away": "Schalke"
+  },
+  {
+    "date": "2027-04-24",
+    "round": "Matchday 31",
+    "home": "Frankfurt",
+    "away": "Leverkusen"
+  },
+  {
+    "date": "2027-05-08",
+    "round": "Matchday 32",
+    "home": "Schalke",
+    "away": "Frankfurt"
+  },
+  {
+    "date": "2027-05-08",
+    "round": "Matchday 32",
+    "home": "RB Leipzig",
+    "away": "SC Paderborn"
+  },
+  {
+    "date": "2027-05-08",
+    "round": "Matchday 32",
+    "home": "Freiburg",
+    "away": "1. FC Köln"
+  },
+  {
+    "date": "2027-05-08",
+    "round": "Matchday 32",
+    "home": "Mainz",
+    "away": "Dortmund"
+  },
+  {
+    "date": "2027-05-08",
+    "round": "Matchday 32",
+    "home": "Augsburg",
+    "away": "Stuttgart"
+  },
+  {
+    "date": "2027-05-08",
+    "round": "Matchday 32",
+    "home": "Union Berlin",
+    "away": "Bremen"
+  },
+  {
+    "date": "2027-05-08",
+    "round": "Matchday 32",
+    "home": "Elversberg",
+    "away": "Hoffenheim"
+  },
+  {
+    "date": "2027-05-08",
+    "round": "Matchday 32",
+    "home": "Leverkusen",
+    "away": "HSV"
+  },
+  {
+    "date": "2027-05-08",
+    "round": "Matchday 32",
+    "home": "Bayern",
+    "away": "M'gladbach"
+  },
+  {
+    "date": "2027-05-15",
+    "round": "Matchday 33",
+    "home": "Frankfurt",
+    "away": "Elversberg"
+  },
+  {
+    "date": "2027-05-15",
+    "round": "Matchday 33",
+    "home": "SC Paderborn",
+    "away": "Union Berlin"
+  },
+  {
+    "date": "2027-05-15",
+    "round": "Matchday 33",
+    "home": "Stuttgart",
+    "away": "RB Leipzig"
+  },
+  {
+    "date": "2027-05-15",
+    "round": "Matchday 33",
+    "home": "Dortmund",
+    "away": "1. FC Köln"
+  },
+  {
+    "date": "2027-05-15",
+    "round": "Matchday 33",
+    "home": "HSV",
+    "away": "Freiburg"
+  },
+  {
+    "date": "2027-05-15",
+    "round": "Matchday 33",
+    "home": "Leverkusen",
+    "away": "Bayern"
+  },
+  {
+    "date": "2027-05-15",
+    "round": "Matchday 33",
+    "home": "Bremen",
+    "away": "Schalke"
+  },
+  {
+    "date": "2027-05-15",
+    "round": "Matchday 33",
+    "home": "M'gladbach",
+    "away": "Augsburg"
+  },
+  {
+    "date": "2027-05-15",
+    "round": "Matchday 33",
+    "home": "Hoffenheim",
+    "away": "Mainz"
+  },
+  {
+    "date": "2027-05-22",
+    "round": "Matchday 34",
+    "home": "RB Leipzig",
+    "away": "Hoffenheim"
+  },
+  {
+    "date": "2027-05-22",
+    "round": "Matchday 34",
+    "home": "Union Berlin",
+    "away": "M'gladbach"
+  },
+  {
+    "date": "2027-05-22",
+    "round": "Matchday 34",
+    "home": "Mainz",
+    "away": "Stuttgart"
+  },
+  {
+    "date": "2027-05-22",
+    "round": "Matchday 34",
+    "home": "Schalke",
+    "away": "Leverkusen"
+  },
+  {
+    "date": "2027-05-22",
+    "round": "Matchday 34",
+    "home": "Elversberg",
+    "away": "Bremen"
+  },
+  {
+    "date": "2027-05-22",
+    "round": "Matchday 34",
+    "home": "Bayern",
+    "away": "Frankfurt"
+  },
+  {
+    "date": "2027-05-22",
+    "round": "Matchday 34",
+    "home": "Augsburg",
+    "away": "HSV"
+  },
+  {
+    "date": "2027-05-22",
+    "round": "Matchday 34",
+    "home": "Freiburg",
+    "away": "Dortmund"
+  },
+  {
+    "date": "2027-05-22",
+    "round": "Matchday 34",
+    "home": "1. FC Köln",
+    "away": "SC Paderborn"
+  }
+]
